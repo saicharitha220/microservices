@@ -14,6 +14,8 @@ The services communicate asynchronously through NATS and JetStream.
 - `user-service` validates requests, creates users, and publishes `user.created` events.
 - `notification-service` consumes `user.created` events via a durable JetStream consumer.
 
+See `docs/architecture.md` for a diagram and end-to-end service flow.
+
 ## Local setup
 
 1. Install Docker.
@@ -29,6 +31,9 @@ The gateway serves a browser-powered test page at `http://localhost:8081` that l
 - view recent `user.created` events in the browser
 
 ## Run the app
+
+### API documentation
+See `docs/api.md` for endpoint details, request/response examples, and curl commands.
 
 ### Create a user
 
